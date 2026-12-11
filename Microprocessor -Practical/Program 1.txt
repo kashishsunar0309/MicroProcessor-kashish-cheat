@@ -1,0 +1,14 @@
+            ➕ Q1. Addition of Two 8-Bit Numbers
+
+Address	Hex Code	Mnemonic	Comments
+2000H	3EH, 08H	MVI A, 08H	Load 06H into Register B
+2002H	06H, 06H	MVI B, 06H	Load 06H into Register B
+2004H	80H		ADD B		Add the content of Register B to Accumulator A
+2005H	32H, 50H, 20H	STA 2050H	Store the content of Accumulator A at memory address 2050H
+2008H	76H		HLT		End the program
+
+✅ Result:
+
+08H + 06H = 0EH
+
+The result 0EH will be stored at memory location 2050H.

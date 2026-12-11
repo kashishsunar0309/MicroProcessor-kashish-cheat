@@ -1,0 +1,12 @@
+subtraction of 2, 16 bit number
++----------------+---------------------+---------------------+------------------------------------------------------------+
+| Address        | Hex Code            | Mnemonic            | Comments                                                   |
++----------------+---------------------+---------------------+------------------------------------------------------------+
+| 8000H          | 3EH, 06H            | MVI A, 06H          | Load lower byte of 1st number (06H) into Accumulator      |
+| 8002H          | D6H, 01H            | SUI 01H             | Subtract lower byte of 2nd number (01H) from Accumulator  |
+| 8004H          | 32H, 50H, 80H       | STA 8050H           | Store lower byte of result at memory address 8050H        |
+| 8007H          | 3EH, 05H            | MVI A, 05H          | Load higher byte of 1st number (05H) into Accumulator     |
+| 8009H          | DEH, 02H            | SBI 02H             | Subtract higher byte of 2nd number (02H) with borrow      |
+| 800BH          | 32H, 51H, 80H       | STA 8051H           | Store higher byte of result at memory address 8051H       |
+| 800EH          | 76H                 | HLT                 | Terminate program                                          |
++----------------+---------------------+---------------------+------------------------------------------------------------+

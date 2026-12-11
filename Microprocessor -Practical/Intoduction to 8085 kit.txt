@@ -1,0 +1,74 @@
+		💻 INTRODUCTION TO 8085 MICROPROCESSOR SIMULATOR KIT
+
+An 8085 Microprocessor Simulator Kit is an educational and training system used to learn and perform practical programs using the 8085 microprocessor. It contains the CPU, memory, keyboard, display, and other supporting circuits.
+
+━━━━━━━━━━━━━━━━━━━━
+
+🖥️ 1. 8085 Microprocessor Simulator Kit
+
+The 8085 Simulator Kit is used to perform experiments and assembly language programs. Users can enter programs through the keyboard and observe the results on the display.
+
+━━━━━━━━━━━━━━━━━━━━
+
+⏱️ 2. Timer/Counter
+
+A Timer/Counter is used to measure time intervals and count external events. It can generate delays and count pulses.
+
+━━━━━━━━━━━━━━━━━━━━
+
+🎛️ 3. Timing and Control Unit
+
+The Timing and Control Unit controls and coordinates all operations of the microprocessor. It generates the necessary control signals for different operations.
+
+━━━━━━━━━━━━━━━━━━━━
+
+🔌 4. I/O Interface
+
+The Input/Output Interface connects external devices with the microprocessor. It allows communication between input/output devices and the CPU.
+
+━━━━━━━━━━━━━━━━━━━━
+
+⌨️🖥️ 5. Keyboard and Display IC
+
+The Keyboard and Display IC controls the keyboard and display. It receives input from the keyboard and sends information to the display.
+
+━━━━━━━━━━━━━━━━━━━━
+
+🔢 6. Data Decoder
+
+A Data Decoder converts binary data or signals into a required form. It helps in selecting and controlling different devices.
+
+━━━━━━━━━━━━━━━━━━━━
+
+📍 7. Address Display
+
+The Address Display shows the memory address currently being accessed by the microprocessor.
+
+━━━━━━━━━━━━━━━━━━━━
+
+💾 8. Memory Unit
+
+The Memory Unit stores programs, data, and instructions. It mainly consists of:
+
+➡️ RAM – Stores temporary data.
+➡️ ROM – Stores permanent programs.
+
+━━━━━━━━━━━━━━━━━━━━
+
+🔒 9. Address Latch
+
+An Address Latch is used to separate and store the lower-order address from the multiplexed address/data bus of the 8085 microprocessor.
+
+━━━━━━━━━━━━━━━━━━━━
+
+🧠 10. 8085 IC
+
+The 8085 IC is an 8-bit microprocessor and the main processing unit of the kit. It executes instructions and performs arithmetic, logical, and control operations.
+
+━━━━━━━━━━━━━━━━━━━━
+
+⌨️ 11. Keyboard
+
+The Keyboard is an input device used to enter programs, data, memory addresses, and commands into the 8085 microprocessor simulator kit.
+
+━━━━━━━━━━━━━━━━━━━━

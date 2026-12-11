@@ -1,0 +1,10 @@
+add 2 , 16 bit number
++----------------+---------------------+---------------------+------------------------------------------------------------+
+| Memory Address | Hex Opcode / Bytes  | Assembly Mnemonic   | Comments                                                   |
++----------------+---------------------+---------------------+------------------------------------------------------------+
+| 8000H          | 21H, 34H, 12H       | LXI H, 1234H        | Load 16-bit data 1234H into HL pair (Low byte first)     |
+| 8003H          | 11H, 11H, 11H       | LXI D, 1111H        | Load 16-bit data 1111H into DE pair (Low byte first)     |
+| 8006H          | 19H                 | DAD D               | Add DE pair to HL pair (HL ← HL + DE)                    |
+| 8007H          | 22H, 50H, 80H       | SHLD 8050H          | Store result from HL pair into 8050H (L) & 8051H (H)     |
+| 800AH          | 76H                 | HLT                 | Terminate program execution                               |
++----------------+---------------------+---------------------+------------------------------------------------------------+
