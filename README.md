@@ -1,4 +1,5 @@
 # 8085 Microprocessor Practical Cheat Sheet
+#To run this you need GNU simulator in app in pc.
 
 A collection of practical programs for the **Intel 8085 microprocessor**, written in 8085 assembly language. Each program is a plain text file that can be loaded into an 8085 simulator or trainer kit.
 
@@ -12,10 +13,10 @@ A collection of practical programs for the **Intel 8085 microprocessor**, writte
 | `P5 - odd-even.txt` | Checks whether a number is odd or even |
 | `p-7-small-largest.txt` | Finds the smallest or largest number in an array |
 | `p8-asce-desc.txt` | Sorts an array in ascending order (bubble sort), with an option for descending order |
-| `Program 1.txt` | _Add description_ |
-| `Program 2.txt` | _Add description_ |
-| `Program 3.txt` | _Add description_ |
-| `Program 4.txt` | _Add description_ |
+| `Program 1.txt` | _8-bit-Addition_ |
+| `Program 2.txt` | _8-bit-Subtraction_ |
+| `Program 3.txt` | _16-bit-Addition_ |
+| `Program 4.txt` | _16-bit-Subtraction_ |
 
 ## Program 8: Sorting an Array
 
